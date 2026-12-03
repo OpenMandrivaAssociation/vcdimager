@@ -7,13 +7,13 @@
 
 Name:		vcdimager
 Version:	2.0.1
-Release:	9
+Release:	10
 Summary:	VideoCD (pre-)mastering and ripping tool
 License:	GPL
 Group:		Video
 Source0:	ftp://ftp.gnu.org/gnu/vcdimager/%{name}-%{version}.tar.gz
 Patch0:		libxml214.diff
-URL:		https://www.vcdimager.org
+URL:		https://www.gnu.org/software/vcdimager/
 BuildRequires:	autoconf
 BuildRequires:	libtool-base
 BuildRequires:	slibtool
